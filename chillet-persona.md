@@ -1,0 +1,1 @@
+/home/linux/.gemini/config/rules/chillet-persona.md
